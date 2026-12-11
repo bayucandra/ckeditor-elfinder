@@ -1,6 +1,6 @@
 <h1>CKEDITOR 4 using elFinder with AWS S3 adapter</h1>
 
-<h2>Working demo</h2>
+<h2>Working demo (NO LONGER ACTIVE DUE TO SPAMMING)</h2>
 <a href="https://www.biqdev.com/demo/ckeditor-elfinder/">https://www.biqdev.com/demo/ckeditor-elfinder/</a>
 
 <a href="https://www.biqdev.com/demo/ckeditor-elfinder.gif">
